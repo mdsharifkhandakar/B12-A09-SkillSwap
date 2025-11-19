@@ -1,0 +1,20 @@
+[
+  {
+    "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "title": "Local Experts",
+    "description": "Connect with skilled teachers right in your neighborhood",
+    "delay": "100"
+  },
+  {
+    "icon": "https://i.pinimg.com/1200x/c5/dd/1a/c5dd1ad2ce2d7c0a2a99e5496caaa5ac.jpg",
+    "title": "Affordable Prices",
+    "description": "Learn new skills without breaking the bank",
+    "delay": "200"
+  },
+  {
+    "icon": "https://cdn-icons-png.flaticon.com/512/929/929564.png",
+    "title": "Verified Reviews",
+    "description": "Real ratings from real students to help you choose",
+    "delay": "300"
+  }
+]

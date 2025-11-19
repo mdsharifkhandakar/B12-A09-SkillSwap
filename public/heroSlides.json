@@ -1,0 +1,23 @@
+[
+  {
+    "img": "https://i.ibb.co/hx5kj9SY/Pointer-to-Progress.png",
+    "title": "Learn New Skills Today",
+    "description": "Connect with local experts and master any skill",
+    "buttonText": "Get Started",
+    "buttonColor": "text-purple-600"
+  },
+  {
+    "img": "https://i.ibb.co/PsZ52j4b/Image2.png",
+    "title": "Share Your Expertise",
+    "description": "Teach what you love and earn extra income",
+    "buttonText": "Become a Teacher",
+    "buttonColor": "text-blue-600"
+  },
+  {
+    "img": "https://i.ibb.co/KkYHYVy/image-Dark.png",
+    "title": "Join Our Community",
+    "description": "Thousands of learners and teachers worldwide",
+    "buttonText": "Explore Skills",
+    "buttonColor": "text-orange-600"
+  }
+]

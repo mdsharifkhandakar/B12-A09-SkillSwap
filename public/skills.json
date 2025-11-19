@@ -1,0 +1,75 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Start your musical journey with our beginner-friendly acoustic guitar classes! Whether you’ve never picked up a guitar before or just want to strengthen your basics, this course is designed to guide you step-by-step. You’ll learn how to properly hold and tune your guitar, play essential open chords, and master common strumming patterns that bring songs to life.",
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=500",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Enhance your spoken English with our conversational sessions designed for non-native speakers. These interactive classes focus on real-life communication, helping you speak naturally and confidently in everyday situations. Through engaging discussions, role-plays, and guided practice, you’ll improve pronunciation, expand vocabulary, and develop the fluency needed to express yourself clearly and effectively in English.",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=500",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Portrait Photography",
+    "providerName": "Emma Wilson",
+    "providerEmail": "emma@skillswap.com",
+    "price": 35,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Discover the art of portrait photography with our hands-on course focused on lighting, composition, and editing. Learn how to use natural and studio light to enhance mood, frame your subjects creatively, and apply professional editing techniques for flawless results. By the end, you’ll confidently capture stunning portraits that tell powerful visual stories.",
+    "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=500",
+    "category": "Arts"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Web Development Basics",
+    "providerName": "John Smith",
+    "providerEmail": "john@skillswap.com",
+    "price": 30,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Master the essentials of web development with our beginner-friendly course on HTML, CSS, and JavaScript. Learn how to structure webpages, style them beautifully, and add interactive features using real coding techniques. By the end, you’ll have the skills and confidence to design, code, and launch your very first website completely from scratch.",
+    "image": "https://i.pinimg.com/736x/9a/14/af/9a14af8ea8f41da2f546e7be0ae5ae92.jpg",
+    "category": "Technology"
+  },
+
+  {
+    "skillId": 5,
+    "skillName": "Digital Marketing Strategies",
+    "providerName": "David Lee",
+    "providerEmail": "david@skillswap.com",
+    "price": 25,
+    "rating": 4.5,
+    "slotsAvailable": 4,
+    "description": "Unlock the power of digital marketing with our comprehensive course on social media, SEO, and content creation. Learn how to build strong online visibility, attract the right audience, and turn followers into customers. Through practical lessons and real-world strategies, you’ll gain the skills needed to grow any business effectively in today’s digital landscape.",
+    "image": "https://i.pinimg.com/736x/0f/7e/c4/0f7ec47a7c44e423d8f3985af8d57143.jpg",
+    "category": "Business"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Maya Sharma",
+    "providerEmail": "maya@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 8,
+    "description": "Experience balance and inner peace through our gentle yoga sessions designed for all levels. Each class focuses on improving flexibility, building strength, and enhancing mindfulness through smooth, guided movements and deep breathing. Whether you’re a beginner or returning to practice, you’ll feel relaxed, energized, and more connected to your body and mind after every session.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500",
+    "category": "Fitness"
+  }
+]

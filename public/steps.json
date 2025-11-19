@@ -1,0 +1,30 @@
+[
+  {
+    "number": "1",
+    "color": "from-purple-500 to-pink-500",
+    "title": "Browse Skills",
+    "description": "Explore hundreds of skills from local experts in your area",
+    "delay": "100"
+  },
+  {
+    "number": "2",
+    "color": "from-blue-500 to-cyan-500",
+    "title": "Book a Session",
+    "description": "Choose a convenient time and book your first learning session",
+    "delay": "200"
+  },
+  {
+    "number": "3",
+    "color": "from-teal-500 to-green-500",
+    "title": "Start Learning",
+    "description": "Connect with your teacher and begin your learning journey",
+    "delay": "300"
+  },
+  {
+    "number": "4",
+    "color": "from-orange-500 to-yellow-500",
+    "title": "Track Progress",
+    "description": "Keep track of your learning goals and measure your improvements over time",
+    "delay": "400"
+  }
+]
